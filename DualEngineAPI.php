@@ -57,7 +57,7 @@ header('X-Robots-Tag: noindex, nofollow');
 
 // 2. CONFIGURATION
 
-define('TMDB_API_KEY', '8eae704f07b29de6aaff3ed0ed45ccdf');
+define('TMDB_API_KEY', getenv('TMDB_API_KEY') ?: '');
 define('TMDB_BASE_URL', 'https://api.themoviedb.org/3');
 define('CACHE_PATH', __DIR__ . '/cache/');
 
