@@ -346,7 +346,7 @@ function serveStreamSources($id, $type, $season, $episode) {
 
     // SERVER 1
 
-    $url1 = "https://vidsrc.xyz/embed/" .
+    $url1 = "https://vidsrc.mov/embed/" .
         ($type === 'tv'
             ? "tv/{$id}/{$season}/{$episode}"
             : "movie/{$id}");
