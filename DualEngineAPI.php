@@ -377,7 +377,7 @@ function serveStreamSources($id, $type, $season, $episode) {
 
     } else {
 
-        $fallback = "https://vidsrc.to/embed/" .
+        $fallback = "https://vidsrc.mov/embed/" .
             ($type === 'tv'
                 ? "tv/{$id}/{$season}/{$episode}"
                 : "movie/{$id}");
@@ -393,7 +393,7 @@ function serveStreamSources($id, $type, $season, $episode) {
 
     if ($imdbId) {
 
-        $url3 = "https://www.2embed.cc/embed/{$imdbId}";
+        $url3 = "https://www.2embed.stream/embed/{$imdbId}";
 
         if ($type === 'tv') {
             $url3 .= "?s={$season}&e={$episode}";
@@ -413,12 +413,12 @@ function serveStreamSources($id, $type, $season, $episode) {
     if ($type === 'movie' && $imdbId) {
 
         $url4 =
-            "https://godriveplayer.com/player.php?imdb={$imdbId}";
+            "https://godriveplayer.to/player.php?imdb={$imdbId}";
 
     } elseif ($type === 'tv') {
 
         $url4 =
-            "https://godriveplayer.com/player.php?type=series" .
+            "https://godriveplayer.to/player.php?type=series" .
             "&tmdb={$id}&season={$season}&episode={$episode}";
     }
 
